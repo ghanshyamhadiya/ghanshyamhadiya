@@ -7,16 +7,27 @@ The part I care most about is trust: source-to-target reconciliation, schema and
 **Portfolio:** [ghanshyam-hadiya0.vercel.app](https://ghanshyam-hadiya0.vercel.app/) · **LinkedIn:** [ghanshyam-hadiya](https://www.linkedin.com/in/ghanshyam-hadiya-13971b2bb/)
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,aws,postgres,mongodb,react,nodejs,git,github" alt="Python, AWS, PostgreSQL, MongoDB, React, Node.js, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=python,aws,terraform,postgres,mongodb,react,nodejs,git,github" alt="Python, AWS, Terraform, PostgreSQL, MongoDB, React, Node.js, Git, GitHub" />
 </p>
 
-![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+**Processing & orchestration**<br/>
+![Apache Spark · PySpark](https://img.shields.io/badge/Apache%20Spark%20%C2%B7%20PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD4?style=for-the-badge)
-![AWS Glue](https://img.shields.io/badge/AWS%20Glue-232F3E?style=for-the-badge)
-![Oracle](https://img.shields.io/badge/Oracle%20ODI%20%C2%B7%20PL%2FSQL-C74634?style=for-the-badge)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**AWS data platform**<br/>
+![AWS Glue](https://img.shields.io/badge/AWS%20Glue-232F3E?style=for-the-badge)
+![Amazon Athena](https://img.shields.io/badge/Amazon%20Athena-232F3E?style=for-the-badge)
+![Lake Formation](https://img.shields.io/badge/Lake%20Formation-232F3E?style=for-the-badge)
+![Amazon MWAA](https://img.shields.io/badge/Amazon%20MWAA-232F3E?style=for-the-badge)
+
+**Enterprise & supply chain**<br/>
+![Oracle ODI · PL/SQL](https://img.shields.io/badge/Oracle%20ODI%20%C2%B7%20PL%2FSQL-C74634?style=for-the-badge)
+![Oracle Fusion ERP](https://img.shields.io/badge/Oracle%20Fusion%20ERP-C74634?style=for-the-badge)
+![Kinaxis](https://img.shields.io/badge/Kinaxis-0072CE?style=for-the-badge)
 
 ---
 
@@ -30,7 +41,7 @@ The part I care most about is trust: source-to-target reconciliation, schema and
 
 #### Toolkit
 
-**Production:** Python · SQL · PySpark · Spark SQL · PL/SQL · AWS Glue · Databricks · Delta Lake · Oracle Data Integrator · Oracle Fusion ERP · Oracle Database
+**Production:** Python · SQL · PySpark · Spark SQL · PL/SQL · AWS Glue · Athena · Lake Formation · MWAA · Apache Airflow · Terraform · Databricks · Delta Lake · Oracle Data Integrator · Oracle Fusion ERP · Oracle Database · Kinaxis
 **Familiar:** PostgreSQL · MongoDB · Pandas · React · Node.js
 **Learning:** Snowflake
 
