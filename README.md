@@ -1,6 +1,6 @@
 ### Hi, I'm Ghanshyam 👋
 
-**Data Engineer** · Data Consultant at Flytics, Ahmedabad. I build cloud data pipelines with **AWS Glue, PySpark, Python and SQL**, owning delivery end to end, from raw ingestion through transformation to validated reporting output.
+**Data Engineer** · Data Consultant at Flytics, Ahmedabad · 🎓 **B.E. Information Technology**, Ahmedabad Institute of Technology (2026). I build cloud data pipelines with **AWS Glue, PySpark, Python and SQL**, owning delivery end to end, from raw ingestion through transformation to validated reporting output.
 
 The part I care most about is trust: source-to-target reconciliation, schema and null checks, and business-rule validation, so a bad load fails loudly instead of quietly publishing wrong numbers.
 
