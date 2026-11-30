@@ -1,18 +1,30 @@
-# 💫 About Me:
-I'm B.E Student<br>I'm currently working on Ecommerce MERN Stack Website<br>I'm Ready for Open-Source Contribution and Collaboration
+### Hi, I'm Ghanshyam 👋
 
+**Data Engineer** · Data Consultant at Flytics, Ahmedabad. I build cloud data pipelines with **AWS Glue, PySpark, Python and SQL**, owning delivery end to end, from raw ingestion through transformation to validated reporting output.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ghnshym__00) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ghanshyam-hadiya-13971b2bb) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/iamhadiya09) 
+The part I care most about is trust: source-to-target reconciliation, schema and null checks, and business-rule validation, so a bad load fails loudly instead of quietly publishing wrong numbers.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Airbnb](https://img.shields.io/badge/Airbnb-%23ff5a5f.svg?style=for-the-badge&logo=Airbnb&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ghanshyamhadiya&theme=onedark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ghanshyamhadiya&theme=onedark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ghanshyamhadiya&theme=onedark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+**Portfolio:** [ghanshyam-hadiya0.vercel.app](https://ghanshyam-hadiya0.vercel.app/) · **LinkedIn:** [ghanshyam-hadiya](https://www.linkedin.com/in/ghanshyam-hadiya-13971b2bb/)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ghanshyamhadiya&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+#### Data engineering work
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [**Supply_chain**](https://github.com/ghanshyamhadiya/Supply_chain) | Databricks medallion pipeline: daily CSVs → Silver Delta → Gold star schema (3 facts, 6 dimensions) with MERGE watermarks, SCD Type 4 history and control-table logging | PySpark · Databricks · Delta Lake · Unity Catalog |
+| [**MigrationTool**](https://github.com/ghanshyamhadiya/MigrationTool) | Converts Oracle SQL from ODI session logs or `.sql` files into PySpark / Spark SQL, using versioned conversion rules fetched at runtime and Claude or Gemini | Python · Node.js · React · PostgreSQL |
+| [**multi-system-integration-dashboard**](https://github.com/ghanshyamhadiya/multi-system-integration-dashboard) | Syncs an external REST API with an internal database, transforms and merges the records, and tags each by source | FastAPI · SQLite · React |
+
+#### Toolkit
+
+**Production:** Python · SQL · PySpark · Spark SQL · PL/SQL · AWS Glue · Databricks · Delta Lake · Oracle Data Integrator · Oracle Fusion ERP · Oracle Database
+**Familiar:** PostgreSQL · MongoDB · Pandas · React · Node.js
+**Learning:** Snowflake
+
+<details>
+<summary>Earlier web projects</summary>
+
+[StyleHub](https://github.com/ghanshyamhadiya/StyleHub) · [Blog-web](https://github.com/ghanshyamhadiya/Blog-web) · [wanderlustApp](https://github.com/ghanshyamhadiya/wanderlustApp) · [expenseTracker](https://github.com/ghanshyamhadiya/expenseTracker) · [Office_management](https://github.com/ghanshyamhadiya/Office_management)
+
+</details>
