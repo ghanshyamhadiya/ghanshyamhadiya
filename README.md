@@ -4,7 +4,7 @@
 
 The part I care most about is trust: source-to-target reconciliation, schema and null checks, and business-rule validation, so a bad load fails loudly instead of quietly publishing wrong numbers.
 
-**Portfolio:** [ghanshyam-hadiya0.vercel.app](https://ghanshyam-hadiya0.vercel.app/) · **LinkedIn:** [ghanshyam-hadiya](https://www.linkedin.com/in/ghanshyam-hadiya-13971b2bb/)
+**Portfolio:** [ghanshyamhadiya.vercel.app](https://ghanshyamhadiya.vercel.app/) · **LinkedIn:** [ghanshyam-hadiya](https://www.linkedin.com/in/ghanshyam-hadiya-13971b2bb/)
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,aws,terraform,postgres,mongodb,react,nodejs,git,github" alt="Python, AWS, Terraform, PostgreSQL, MongoDB, React, Node.js, Git, GitHub" />
